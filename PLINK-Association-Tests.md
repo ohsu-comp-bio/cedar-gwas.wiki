@@ -1,5 +1,3 @@
-# PLINK Associations
-
 ## Convert Minimac3 VCF to PLINK
 PLINK has its own file formats including: `.bim`, `.bed`, `.fam`. Note the `.bed` file is not the same as UCSC's BED format. Example conversion:
 
