@@ -22,11 +22,11 @@ It's also a good idea to filter out variants that have a minor allele of less th
 
 Example Command using Spearman Correlation (see wiki for using the [R-plugin](https://github.com/ohsu-comp-bio/cedar-gwas/wiki/Rserve-and-the-R-plugin-for-PLINK)):
 
-`plink --bfile [prefix to plink files] --R Rplink.spearman.correlation.R --pheno [phenotype file] --maf 0.1 --hwe 1e-8 --out [prefix for output files] --noweb`
+`plink --bfile [prefix to plink files] --R Rplink.spearman.correlation.R --pheno [phenotype file] --maf 0.1 --hwe 1e-8 --out [prefix for output files] --noweb --allow-no-sex`
 
 Example Command using Case/Control Association:
 
-`plink --bfile [prefix to plink files] --pheno [phenotype file] --assoc --noweb --maf 0.1 --hwe 1e-8  --out [prefix for output files]`
+`plink --bfile [prefix to plink files] --pheno [phenotype file] --assoc --noweb --maf 0.1 --hwe 1e-8  --out [prefix for output files] --allow-no-sex`
 
 ## Output
 The output includes information about the SNP/Allele being tested, the Spearman coefficient, p-value, and confidence intervals.
