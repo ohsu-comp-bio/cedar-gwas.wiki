@@ -20,7 +20,7 @@ TCGA-CH-5772    TCGA-CH-5772    0.207180609292677
 
 It's also a good idea to filter out variants that have a minor allele of less than 10% (`--maf 0.1`) and fail hardy-weinberg test (`--hwe 1e-8`).
 
-Example Command using Spearman Correlation:
+Example Command using Spearman Correlation (see wiki for using the [R-plugin](https://github.com/ohsu-comp-bio/cedar-gwas/wiki/Rserve-and-the-R-plugin-for-PLINK)):
 
 `plink --bfile [prefix to plink files] --R Rplink.spearman.correlation.R --pheno [phenotype file] --maf 0.1 --hwe 1e-8 --out [prefix for output files] --noweb`
 
